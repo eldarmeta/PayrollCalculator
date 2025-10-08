@@ -11,7 +11,6 @@ public class Employee {
         this.name = name;
         this.hoursWorked = hoursWorked;
         this.payRate = payRate;
-
     }
 
     public int getEmployeeId() {
@@ -22,14 +21,19 @@ public class Employee {
         return name;
     }
 
-    public double getGrossPay(){
+    public double getHoursWorked() {
+        return hoursWorked;
+    }
+
+    public double getPayRate() {
+        return payRate;
+    }
+
+    public double getGrossPay() {
         if (hoursWorked > 40.0) {
             double overtimeHours = hoursWorked - 40.0;
             double overtimePay = overtimeHours * (payRate * 1.5);
             double basePay = 40.0 * payRate;
-            return basePay + overtimePay;
-        } else {
-            return hoursWorked * payRate;
-    }
-}
-}
+        }
+        return 0;
+    }}
